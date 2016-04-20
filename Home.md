@@ -11,6 +11,7 @@ There are many participators in the Dronecode project. Participators are classif
 
 
 * What is the governance structure?
+The Dronecode project is structured as a open source license, open design, development, and open governance model. Any participator, or organization can engage directly and immediately to shape the project. Everyone has the ability to contribute code. The codes are elected then will be sent to the Technical Steering Committee (TSC).
 *    How is code committed and reviewed before it is merged into the master codebase.
 *    Codes of conduct
 *    Defined Processes, etc.
