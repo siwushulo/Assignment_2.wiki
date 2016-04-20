@@ -1,6 +1,11 @@
-Dronecode
+Dronecode: The open source UAV platform
 * Intro / the motivation and purpose of the project.
+The Dronecode Project is an open source and collaborative project that is under a nonprofit structure governed by the Linux Foundation. The task for this project is to develop Unmanned Aerial Vehicles (UAVs) by leveraging a common, shared open source platform. 
+Dronecode creates a neutral and transparent body that allows other parties and developers to participate and contribute in the development of the project. By partnering with the Linux Foundation, the Dronecode community will have access to collaboration best practices and resources to spread the reach of collaboratively-developed and open software.
+
 * Who sponsors the project
+Dronecode's sponsors includes:
+Uaviators, computational sensing + robotics, Openrelief, Open Source Robotics Foundation, OpenTX, Aerospace design lab, TEAM TILTROTOR, UAVCAN
 * Who participates in the project 
 * What is the governance structure?
 *    How is code committed and reviewed before it is merged into the master codebase.
