@@ -4,9 +4,12 @@ The Dronecode Project is an open source and collaborative project that is under 
 Dronecode creates a neutral and transparent body that allows other parties and developers to participate and contribute in the development of the project. By partnering with the Linux Foundation, the Dronecode community will have access to collaboration best practices and resources to spread the reach of collaboratively-developed and open software.
 
 * Who sponsors the project
-Dronecode's sponsors includes:
+Dronecode's sponsors include:
 Uaviators, computational sensing + robotics, Openrelief, Open Source Robotics Foundation, OpenTX, Aerospace design lab, TEAM TILTROTOR, UAVCAN
 * Who participates in the project 
+There are many participators in the Dronecode project. Participators are classified to Platinum members (3DR, Qualcomm), Gold members (Baidu, Intel, Yuneec), and Silver Members(Aerotenna, Airmap, and etc) here's the link for the complete list of the project participators. https://www.dronecode.org/about/project-members
+
+
 * What is the governance structure?
 *    How is code committed and reviewed before it is merged into the master codebase.
 *    Codes of conduct
